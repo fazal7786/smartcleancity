@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- saved from url=(0036)http://127.0.0.1:5500/frontpage.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Clean City</title>
+    <link rel="stylesheet" href="./index_files/j.css">
+   
+</head>
+<body>
+    
+<div class="parent"> 
+    <h1 class="tag">Help Keep Our City Clean and Green!</h1>
+    <p class="tagp">Together we can Report, Track, and Resolve</p>
+    
+    <div class="banner">
+        <img src="./index_files/clean2.0-Copy.jpeg" class="cleanimg" alt="Clean city banner">
+    </div>
+    
+    <a href="http://127.0.0.1:5500/volunteers-ngos.html">     
+        <div class="createvent" id="createEventBtn">Volunteers &amp; NGOs</div>
+    </a>
+    
+    <div class="representgarbage1">
+        <div class="card3">
+            <h2 id="wasteCollected">🗑️ 0 KG</h2>
+            <p>Waste Collected in City</p>
+        </div>
+    </div>
+    
+    <div class="representgarbage2">
+        <div class="card3"> 
+            <h2 id="wasteCleaned">🧹🪣 0 KG</h2>
+            <p>Waste Cleaned &amp; Resolved</p>
+        </div>
+    </div>
+    
+    <div class="nav" id="navbar">
+        <a href="http://127.0.0.1:5500/home.html">
+            <div class="home"> 🏠 Home</div>
+        </a>
+        <a href="http://127.0.0.1:5500/transparency.html">
+            <div class="dashboard"> 📊 Dashboard</div>
+        </a>
+        <a href="http://127.0.0.1:5500/report.html">
+            <div class="reportisue1"> 📄 Report</div>
+        </a>
+        <a href="http://127.0.0.1:5500/leaderboard.html">
+            <div class="leaderboard"> 🏆 Leaderboard</div>
+        </a>
+        <a href="http://127.0.0.1:5500/login.html" id="loginNavBtn" style="display: block;">
+            <div class="loginNavBtn">🔐 Login</div>
+        </a>
+    </div>
+</div>
+
+<script src="./index_files/app.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
